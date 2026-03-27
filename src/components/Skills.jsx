@@ -39,7 +39,7 @@ const skills = [
   {
     name: "Product Design",
     icon: <SiFigma className="text-purple-500" />,
-    image: "https://images.unsplash.com/photo-1586717791821-3f44a563dc4c?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
     description: "Bridging the gap between design and code. Creating high-fidelity prototypes that focus on user psychology and conversion.",
     tags: ["Figma", "UI/UX", "Prototyping"]
   },

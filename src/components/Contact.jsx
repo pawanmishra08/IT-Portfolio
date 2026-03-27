@@ -1,5 +1,4 @@
 export default function Contact() {
-  // Replace this with your actual phone number (include country code, no spaces/plus)
   const whatsappNumber = "+9779847766260";
   const whatsappLink = `https://wa.me/${whatsappNumber}`;
 
@@ -12,7 +11,6 @@ export default function Contact() {
         </p>
 
         <div className="flex flex-col gap-6 items-center">
-          {/* Email Link */}
           <a
             href="mailto:pawanm9816@gmail.com"
             className="text-2xl font-semibold text-cyan-400 hover:text-cyan-300 transition-colors break-all"
@@ -20,7 +18,6 @@ export default function Contact() {
             pawanm9816@gmail.com
           </a>
 
-          {/* WhatsApp Button */}
           <a
             href={whatsappLink}
             target="_blank"

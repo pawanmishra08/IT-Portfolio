@@ -7,7 +7,9 @@ export default function Navbar() {
         </span>
         <div className="flex gap-8 text-sm font-medium text-slate-300">
           <a href="#home" className="hover:text-cyan-400 transition">Home</a>
+          <a href="#about" className="hover:text-cyan-400 transition">About</a>
           <a href="#skills" className="hover:text-cyan-400 transition">Skills</a>
+          <a href="#projects" className="hover:text-cyan-400 transition">Projects</a>
           <a href="#contact" className="hover:text-cyan-400 transition">Contact</a>
         </div>
       </div>
