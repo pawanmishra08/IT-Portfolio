@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import profileImg from '../assets/img.jpeg';
+import profileImg from '../assets/my-img.png';
 
 export default function About() {
   return (
