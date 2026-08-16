@@ -1,9 +1,9 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Skills from './components/Skills';
-import Contact from './components/Contact';
 import Footer from './components/Footer';
 import About from './components/About';
+import ChatWidget from './components/ChatWidget';
 
 function App() {
   return (
@@ -13,9 +13,9 @@ function App() {
         <Hero />
         <About />
         <Skills />
-        <Contact />
       </main>
       <Footer />
+      <ChatWidget />
     </div>
   );
 }
