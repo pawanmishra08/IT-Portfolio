@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import cvFile from '/cv.pdf?url';
+import cvFile from '/Pawan_Mishra_CV.pdf?url';
 import profileImg from '../assets/my-img.png';
 
 export default function Hero() {
